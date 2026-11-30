@@ -32,4 +32,50 @@ def test2():
     count_greter = (lap_times > 90).sum()
     print(count_greter)
     print(greter_90)
-test2()
+
+def test3():
+    speeds = np.array([180, 215, 198, 240, 175, 225, 205, 190])
+    greater_200 = speeds[speeds>=200]
+    total_count = (speeds>=200).sum()
+    avg = (greater_200).sum()/total_count
+    print(greater_200)
+    print(avg)
+    print(total_count)
+
+def test4():
+    arr = np.array([
+        [10,20,30],[40,50,60]
+    ])
+
+    print(arr.shape)
+    print(arr.ndim)
+    print(arr.size)
+
+    arr2 = np.arange(1,13)
+    reshaped_arr = arr2.reshape(2,2,3)
+    print(reshaped_arr)
+    print(reshaped_arr.ndim)
+    print(reshaped_arr.shape)
+
+def test5():
+    players = np.array([
+    [10, 20, 30, 40],
+    [50, 60, 70, 80],
+    [90, 100, 110, 120]
+    ])
+
+    greter_50 = players[players >= 50]
+    count = (players >= 50).sum()
+    print(f'Total elements greater then 50 : {count}')
+    print(greter_50)
+    print(greter_50.shape)
+    print(greter_50.ndim)
+    reshaped = greter_50.reshape(4,2)
+    print(reshaped)
+    print(reshaped.shape)
+    print(reshaped.ndim)
+
+    avg = greter_50.sum() / greter_50.size
+    print(avg) 
+
+test5()
