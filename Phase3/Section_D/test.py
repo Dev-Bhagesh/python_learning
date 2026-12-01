@@ -78,4 +78,47 @@ def test5():
     avg = greter_50.sum() / greter_50.size
     print(avg) 
 
-test5()
+def test6():
+    lap_time = np.array([90,85,100,75,95])
+
+    print(lap_time + 5)
+    print(lap_time - 10)
+    print(lap_time * 2)
+    print(lap_time / 5)
+    print(lap_time ** 2)
+
+def test7():
+    num = np.array([-4, -9, 16, 25, 36])
+
+    print(np.abs(num))
+    print(np.square(num))
+    print(np.sqrt(num))
+
+def test8():
+    scores = np.array([
+    [80, 90, 70],
+    [60, 85, 95],
+    [75, 65, 90]
+    ])
+
+    print(np.sum(scores))
+    print(np.max(scores))
+    print(np.min(scores))
+    print(np.average(scores))
+    print(np.sum(scores,axis=0))
+    print(np.sum(scores,axis=1))
+
+def test9():
+    player1 = np.array([50, 50, 50, 50, 50])
+    player2 = np.array([10, 30, 50, 70, 90])
+
+    scores = np.array([20, 30, 40, 50, 60, 70, 80])
+
+    # print(np.var(player1))
+    # print(np.var(player2))
+    print(np.mean(scores))
+    print(np.var(scores))
+    print(np.std(scores))
+    print(np.round(np.std(scores),2))
+
+test9()
