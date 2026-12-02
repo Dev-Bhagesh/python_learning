@@ -121,4 +121,41 @@ def test9():
     print(np.std(scores))
     print(np.round(np.std(scores),2))
 
-test9()
+def test10():
+    a = np.array([
+        [2, 4],
+        [6, 8]
+    ])
+
+    b = np.array([
+        [1, 3],
+        [5, 7]
+    ])
+
+    print(a+b)
+    print(a-b)
+    print(a * b)
+    print(a @ b)
+
+def test11():
+    a = np.array([3, 5, 7])
+    b = np.array([2, 4, 6])
+    print(a @ b)
+    print(np.dot(a,b))
+
+def test12():
+    matrix = np.array([
+        [10, 20],
+        [30, 40],
+        [50, 60]
+    ])
+
+    print(matrix)
+    print(matrix.shape)
+    # print(matrix.T)
+    transpos = np.transpose(matrix)
+    print(transpos)
+    print(transpos.shape)
+    
+
+test12()
