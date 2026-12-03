@@ -45,8 +45,12 @@ def test4():
     }
 
     df = pd.DataFrame(players)
+
+    print(df[(df['Kills'] > 20) & (df['Wins'] > 3)])
+
     # print(df)
-    print(df['Kills'])
+    # print(df['Kills'])
     # print(df.head(3))
-    print(df.iloc[0:2])
+    # print(df.iloc[0:2])
+
 test4()
