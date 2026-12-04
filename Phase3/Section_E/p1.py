@@ -37,6 +37,7 @@ def test3():
     print(df)
 
 def test4():
+
     players = {
         "Player": ["Alex", "John", "David", "Sam", "Mike"],
         "Kills": [15, 22, 8, 30, 18],
@@ -46,11 +47,34 @@ def test4():
 
     df = pd.DataFrame(players)
 
-    print(df[(df['Kills'] > 20) & (df['Wins'] > 3)])
+    print(df[(df['Kills'] > 15) & (df['Wins'] > 3)])
 
     # print(df)
     # print(df['Kills'])
     # print(df.head(3))
     # print(df.iloc[0:2])
 
-test4()
+def test5():
+    players = {
+        "Player": ["Alex", "John", "David", "Sam", "Mike"],
+        "Kills": [15, 22, 8, 30, 18],
+        "Deaths": [5, 10, 12, 7, 9],
+        "Wins": [3, 5, 1, 6, 4]
+    }
+
+    df = pd.DataFrame(players)
+    print(df[(df['Deaths'] < 10) | (df['Wins'] > 4)])
+
+def test6():
+    players = {
+        "Player": ["Alex", "John", "David", "Sam", "Mike"],
+        "Kills": [15, 22, 8, 30, 18],
+        "Deaths": [5, 10, 12, 7, 9],
+        "Wins": [4, 5, 1, 6, 4]
+    }
+
+    df = pd.DataFrame(players)
+
+    # print(df.sort_values(by=['Deaths'] , ascending=True))
+    print(df.sort_values(by=['Wins','Kills'] , ascending=False))
+test6()
