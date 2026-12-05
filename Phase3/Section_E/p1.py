@@ -76,5 +76,6 @@ def test6():
     df = pd.DataFrame(players)
 
     # print(df.sort_values(by=['Deaths'] , ascending=True))
-    print(df.sort_values(by=['Wins','Kills'] , ascending=False))
+    print(df.sort_values(by=['Wins','Kills'] , ascending=[True,False]))
+
 test6()
