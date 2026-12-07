@@ -1,4 +1,5 @@
 import pandas as pd
+import numpy as np
 
 def test1():
     players = {
@@ -28,6 +29,7 @@ def test2():
     print(result2)
 
 def test3():
+
     players = {
         "Player": ["Alex", "John", "David", "Sam", "Mike"],
         "Kills": [15, 22, 8, 30, 18],
@@ -49,6 +51,22 @@ def test3():
             performance.append('Average')    
 
     df['Performence'] = performance
+    # print(df)
+
+    status = np.where((df["Kills"]>= 20) & (df['Deaths'] <= 10), "Intermediate","Beginner")
+
+    # for index,row in df.iterrows():
+    #     if row['Kills'] >= 20 and row['Deaths'] < 10:
+    #         status.append('Pro')
+    #     elif row['Kills'] >= 15:
+    #         status.append('Intermediat')
+    #     else:
+    #         status.append('Begener')
+
+    df['Status'] = status
+
     print(df)
+
+# def test4():
 
 test3()
