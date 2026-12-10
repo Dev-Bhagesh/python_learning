@@ -78,4 +78,32 @@ def test6():
     # print(df.sort_values(by=['Deaths'] , ascending=True))
     print(df.sort_values(by=['Wins','Kills'] , ascending=[True,False]))
 
-test6()
+def test7():
+    movies = {
+        "Movie": ["Interstellar", "Inception", "Avatar", "Titanic", "Joker"],
+        "Rating": [8.7, 8.8, 7.9, 7.9, 8.3],
+        "Views": [95000, 120000, 150000, 80000, 110000],
+        "Duration": [169, 148, 162, 195, 122]
+    }
+
+    df = pd.DataFrame(movies)
+    # print(df[df['Rating'] > 8])
+    # print('='*20)
+    # print(df[df['Views'] > 100000])
+    total_views = sum(df["Views"])
+    # print(total_views)
+    avg_rating = sum(df['Rating'])/5
+    # print(avg_rating)
+
+    # print('************ Movies With Heigest Views *************')
+    # print(df.sort_values(by=['Rating'],ascending=False))
+    # print("-"*50)
+    # print(df.sort_values(by=['Duration']))
+    # print("-"*50)
+    # print(df.sort_values(by=['Views'],ascending=False))
+
+    popular_M = pd.DataFrame(df[(df['Rating'] > 8) & (df["Views"] > 90000)])
+    # print(popular_M.sort_values(by=['Views'] , ascending=False))
+    print(df.sort_values(by=['Rating'] , ascending=False).head(1))
+    print(df.sort_values(by=['Rating'],ascending=True).head(1))
+test7()
